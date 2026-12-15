@@ -97,7 +97,7 @@ pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace;fo
 .notes li{margin-bottom:6px;font-size:.95rem}
 
 /* Araçlar */
-.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tools{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
 .tool{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff}
 .tool p{margin:0;color:var(--muted);font-size:.92rem}
 
