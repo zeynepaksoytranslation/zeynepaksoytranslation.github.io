@@ -96,6 +96,17 @@ pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace;fo
 .notes ul{margin:0;padding-left:20px}
 .notes li{margin-bottom:6px;font-size:.95rem}
 
+.col p + p{margin-top:10px}
+.para-h{font-weight:600;font-size:.95rem}
+.footnote{font-size:.85rem;font-style:italic;color:var(--muted)}
+.terms{columns:2;column-gap:28px}
+.dialog{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.dialog-head,.line{display:grid;grid-template-columns:1fr 1fr}
+.dialog-head span{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600;padding:10px 16px;background:var(--bg)}
+.line{border-top:1px solid var(--line)}
+.line p{margin:0;padding:10px 16px;font-size:.95rem}
+.line p + p{border-left:3px solid var(--accent);background:var(--bg)}
+
 /* Araçlar */
 .tools{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
 .tool{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff}
@@ -131,4 +142,8 @@ pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace;fo
   .section{padding:56px 0}
   .facts,.cards,.tools,.pair,.form .row{grid-template-columns:1fr}
   .sample{padding:18px}
+  .terms{columns:1}
+  .dialog-head{display:none}
+  .line{grid-template-columns:1fr}
+  .line p + p{border-left:0;border-top:1px dashed var(--line)}
 }
